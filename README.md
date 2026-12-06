@@ -9,7 +9,7 @@
 <!-- TODO: replace the two "#" links below with your portfolio and resume URLs -->
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-click_here-2563EB?style=flat-square)](https://sivahkrishna-portfolio.vercel.app)
 [![Linkdin](https://img.shields.io/badge/LINKEDIN-click_here-2563EB?style=flat-square)](https://www.linkedin.com/in/sivahkrishna/)
-[![Resume](https://img.shields.io/badge/RESUME-click_here-2563EB?style=flat-square&logo=adobeacrobatreader&logoColor=white)](#)
+[![Resume](https://img.shields.io/badge/RESUME-click_here-2563EB?style=flat-square&logo=adobeacrobatreader&logoColor=white)](assets/Sivakrishna-resume.pdf)
 <!-- Optional, add when ready:
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-2563EB?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-id)
 [![Email](https://img.shields.io/badge/EMAIL-2563EB?style=flat-square)](mailto:you@example.com)
